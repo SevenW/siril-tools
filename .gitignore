@@ -1,5 +1,6 @@
 # Local reference material kept outside the repository
-/graxpert-macos/supporting-files/
+/GraXPert-AppleSilicon/supporting-files/
+/GraXPert-AppleSilicon/test-images/
 
 # macOS and Python-generated files
 .DS_Store

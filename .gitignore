@@ -1,0 +1,7 @@
+# Local reference material kept outside the repository
+/graxpert-macos/supporting-files/
+
+# macOS and Python-generated files
+.DS_Store
+__pycache__/
+*.py[cod]

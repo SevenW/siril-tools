@@ -1,0 +1,1 @@
+See folder graxpert-macos for apple silicon M1 and later for denoising and deconvolution on GPU.
